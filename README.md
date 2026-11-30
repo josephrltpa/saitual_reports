@@ -21,6 +21,7 @@ The application and scraper are focused on the following 19 villages/Panchayats:
 2. **Active Job Cards Register (5,151 Active Households)**
    - Automatically filters out all deleted job cards marked with an asterisk (`*`).
    - Fast client-side pagination (25, 50, 100, 250 per page) and instant search by Job Card No. or Household Head.
+   - **Export JC List** downloads the current filtered list (village + search) as an Excel `.xlsx` workbook containing only **Job Card No.** and **Head of Household**.
    - One-click access to official government dossiers and the embedded Worker Passbook.
 
 3. **Integrated Worker Payment Passbook**
